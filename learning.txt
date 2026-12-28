@@ -1,0 +1,4 @@
+I am learning Git and GitHub
+I am learning Git commands
+I am learning GitHub repositories
+I am becoming a developer
